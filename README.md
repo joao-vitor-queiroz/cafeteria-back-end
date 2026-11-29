@@ -31,3 +31,19 @@ src/main/java/com/example/demo/
 ├── repository/   # Acesso ao banco de dados
 └── model/        # Entidades (Cliente, Pedido, Produto, Ingredientes, CartaoFidelidade)
 ```
+
+---
+
+## 🗄️ Banco de dados
+
+PostgreSQL na **Neon**, com o schema controlado por migrations **Flyway** (`src/main/resources/db/migration`). O Hibernate só valida (`ddl-auto=validate`).
+
+Antes de rodar, defina as variáveis de ambiente (por exemplo em um arquivo `.env` na raiz, que já está no `.gitignore`):
+
+```text
+NEON_DB_URL=jdbc:postgresql://<host>/<database>?sslmode=require
+NEON_DB_USER=<usuario>
+NEON_DB_PASSWORD=<senha>
+```
+
+Depois é só iniciar a aplicação (`./mvnw spring-boot:run` ou pelo VS Code com `envFile` apontando para o `.env`). Na primeira execução o Flyway cria as tabelas.
