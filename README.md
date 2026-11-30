@@ -6,6 +6,15 @@ API da cafeteria feita com **Spring Boot**, organizada em camadas (Controller �
 
 ---
 
+# Integrantes da equipe
+
+Fernando Erivan <br>
+João Vitor <br>
+Kaio Gabriel <br>
+Suedson Fernando
+
+---
+
 ## 🧩 Diagrama de Classes
 
 ![Diagrama de classes da Cafeteria Back-End](docs/diagrama-cafeteria.png)
